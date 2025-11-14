@@ -1,0 +1,35 @@
+{
+  "name": "empty-folders",
+  "version": "1.0.3",
+  "type": "commonjs",
+  "description": "A tiny CLI tool to detect empty folders inside your project (defaults to src/). Perfect for Next.js / React / Node projects to keep your structure clean.",
+  "main": "index.js",
+  "author": "Reza Zare <rezazare2088@gmail.com>",
+  "bin": {
+    "empty-folders": "index.js"
+  },
+  "keywords": [
+    "cli",
+    "empty",
+    "folders",
+    "check",
+    "lint",
+    "filesystem",
+    "tool",
+    "clean",
+    "structure",
+    "nextjs",
+    "nodejs",
+    "typescript",
+    "javascript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rezazare76/empty-folders.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rezazare76/empty-folders/issues"
+  },
+  "homepage": "https://github.com/Rezazare76/empty-folders#readme"
+}
